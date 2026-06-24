@@ -1,1 +1,1 @@
-Magefile helper library
+Magefile (https://magefile.org/) helper library
